@@ -1,0 +1,92 @@
+/* ========== GLOBAL STYLES ========== */
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family: "Poppins", sans-serif;
+  color:#03396c;
+  background:linear-gradient(to right,#e3f2fd,#bbdefb);
+  display:flex; flex-direction:column; min-height:100vh;
+}
+
+/* ========== HEADER ========== */
+header {
+  background:#1565c0;
+  color:#fff;
+  padding:1rem;
+  text-align:center;
+  border-radius:0 0 20px 20px;
+}
+nav button {
+  background:#fff;
+  color:#1565c0;
+  border:none;
+  padding:8px 14px;
+  margin:5px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.3s;
+}
+nav button:hover { background:#bbdefb; }
+
+/* ========== SECTIONS ========== */
+main { flex:1; padding:1rem; text-align:center; }
+section { display:none; animation:fadeIn 0.6s; }
+section.active { display:block; }
+@keyframes fadeIn { from{opacity:0;} to{opacity:1;} }
+
+/* ========== SHOP ========== */
+.grid {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:15px;
+  margin-top:1rem;
+}
+.product {
+  background:#fff;
+  border-radius:10px;
+  padding:1rem;
+  width:160px;
+  box-shadow:0 3px 8px rgba(0,0,0,0.1);
+  transition:transform 0.2s;
+}
+.product:hover { transform:scale(1.05); }
+
+/* ========== CONTACT FORM ========== */
+form {
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  max-width:300px;
+  margin:auto;
+}
+input, textarea {
+  padding:8px;
+  border-radius:8px;
+  border:1px solid #90caf9;
+}
+button.cta, form button {
+  background:#1565c0;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  padding:10px;
+  cursor:pointer;
+}
+button.cta:hover, form button:hover {
+  background:#0d47a1;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background:#1565c0;
+  color:white;
+  text-align:center;
+  padding:0.5rem;
+  border-radius:20px 20px 0 0;
+}
+
+/* ========== RESPONSIVE ========== */
+@media(max-width:600px){
+  .grid { flex-direction:column; align-items:center; }
+  .product { width:80%; }
+}

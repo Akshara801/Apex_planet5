@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Final Web App | Apex Planet</title>
+  <link rel="stylesheet" href="style4.css" />
+</head>
+<body>
+  <header>
+    <h1>🌍 Apex Planet Web App</h1>
+    <nav>
+      <button onclick="showPage('home')">Home</button>
+      <button onclick="showPage('shop')">Shop</button>
+      <button onclick="showPage('contact')">Contact</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="active">
+      <h2>Welcome to My Optimized Web App</h2>
+      <p>Fast, responsive, and fully compatible across browsers — built using HTML, CSS, and JavaScript.</p>
+      <button class="cta" onclick="showPage('shop')">Explore Shop</button>
+    </section>
+
+    <!-- Shop -->
+    <section id="shop">
+      <h2>Shop Products</h2>
+      <input type="text" id="searchInput" placeholder="Search products..." />
+      <div id="productContainer" class="grid"></div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <p id="formMsg"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Apex Planet | Optimized Web App</p>
+  </footer>
+
+  <script src="script4.js" defer></script>
+</body>
+</html>
